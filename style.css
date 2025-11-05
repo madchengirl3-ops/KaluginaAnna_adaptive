@@ -87,5 +87,13 @@ footer {
     justify-content: center;
     color: #FFFF;
 }
-
-
+/* footer и header куда-то съезжают при изменении размера экрана, не могу понять, прошу объяснить*/
+@media (max-width: 360px) {
+    .bouquets-info {
+        flex-direction: column;
+        text-align: center;
+    }
+    .bouquets-info-item {
+        width: 100%;
+    }
+}
