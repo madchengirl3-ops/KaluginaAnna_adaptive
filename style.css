@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+header {
+    box-shadow: 0 15px 35px #0000001a;
+}
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+h1 {text-align: center;}
+.bouquets-info {
+    display: flex;
+    justify-content: space-between;
+}
+.bouquets-info-item {
+    width: 196px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    font-size: 16px;
+    margin: 39px;
+}
+.bouquets-info-item-title {
+    width: 100%;
+    font-weight: 600;
+    font-size: 18px;
+}
+.quote-info {
+    height: 281px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-top: 1px solid #FFB5B5;
+    border-bottom: 1px solid #FFB5B5;
+    font-style: italic;
+    color: #FF445A;
+    text-shadow: 0 4px 4px #0000001a;
+}
+.quote-info-item {
+font-size: 32px;
+}
+p {
+    margin: 5px;
+}
+.poem-flower {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.poem-text {
+    width: 555px;
+    height: 265px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    justify-content: left;
+    margin: 80px;
+    text-shadow: 0 4px 4px #0000001a;
+    line-height: 150%;
+    
+}
+.flowers {
+    margin: 80px;
+}
+footer {
+    height: 80px;
+    background-color: #FFB5B5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFF;
+}
+
+
